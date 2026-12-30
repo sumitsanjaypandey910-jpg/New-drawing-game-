@@ -1,0 +1,6 @@
+{
+  "name": "Color Draw ASMR",
+  "description": "A relaxing ASMR coloring book game with trace-and-fill drawing mechanics, textured brushes, and soothing procedural sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
